@@ -31,7 +31,7 @@ Downloader for Chzzk live streams
 </div>
 
 ### Version
-Version 2.13.1, November 25, 2026 00:00:00
+Version 2.14.0, December 04, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** Streamlink (Requires Streamlink 8.6.1 or higher)
@@ -159,7 +159,7 @@ Downloader for Chzzk replay videos
 </div>
 
 ### Version
-Version 2.13.1, November 25, 2026 00:00:00
+Version 2.14.0, December 04, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** Streamlink (Requires Streamlink 8.6.1 or higher)
@@ -286,7 +286,7 @@ Downloader for Chzzk clips
 </div>
 
 ### Version
-Version 2.13.1, November 25, 2026 00:00:00
+Version 2.14.0, December 04, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** The official major versions of FFmpeg (Requires FFmpeg 8.0 or higher)
@@ -395,7 +395,7 @@ Finalizer for Chzzk transport streams
 </div>
 
 ### Version
-Version 2.13.1, November 25, 2026 00:00:00
+Version 2.14.0, December 04, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** The official major versions of FFmpeg (Requires FFmpeg 8.0 or higher)

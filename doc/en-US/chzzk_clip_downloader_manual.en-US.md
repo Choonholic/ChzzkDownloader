@@ -7,7 +7,7 @@ Downloader for Chzzk clips
 </div>
 
 ## Version
-Version 2.13.1, November 25, 2026 00:00:00
+Version 2.14.0, December 04, 2026 00:00:00
 
 ## Prerequisites
 - **[Mandatory]** The official major versions of FFmpeg (Requires FFmpeg 8.0 or higher)
@@ -68,7 +68,7 @@ clip                    Clip UID or URL to download
 --category [CATEGORY]   Set output categorize method (none|streamer)
 --exist [EXIST]         Set save method when the target file already exists (rename|skip|overwrite)
 --threshold [THRESHOLD] Set low disk space threshold (1-50%)
---thumb [THUMB]         Set the thumbnail saving preference (skip|match|best)
+--thumb [THUMB]         Set the thumbnail saving preference (skip|match|save|best)
 ```
 
 #### Metadata
@@ -220,6 +220,7 @@ The following handling methods can be set with options of `--thumb` parameter.
 
 - `skip`: Do not save the thumbnail.
 - `match`: Match the selected video quality (server default).
+- `save`: Alias for `match`, retained for compatibility.
 - `best`: Use the highest resolution available.
 
 If you want to set this option to default, just use `--thumb` like below.

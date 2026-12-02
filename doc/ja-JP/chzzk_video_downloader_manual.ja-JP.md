@@ -7,7 +7,7 @@ Chzzkのリプレイビデオ用のダウンローダー
 </div>
 
 ## バージョン
-Version 2.13.1, November 25, 2026 00:00:00
+Version 2.14.0, December 04, 2026 00:00:00
 
 ## 必須事項
 - **[必須]** Streamlink（Streamlink 8.6.1またはそれ以上が必要）
@@ -81,7 +81,7 @@ video                   ダウンロードするビデオ番号またはURL
 --category [CATEGORY]   保存時のカテゴリ分け方法を設定 (none|streamer)
 --exist [EXIST]         対象ファイルが既に存在する場合の保存方法を設定 (rename|skip|overwrite)
 --threshold [THRESHOLD] ディスク空き容量のしきい値を設定 (1-50%)
---thumb [THUMB]         サムネイル画像の処理方法を設定 (skip|match|best)
+--thumb [THUMB]         サムネイル画像の処理方法を設定 (skip|match|save|best)
 ```
 
 #### メタデータ
@@ -289,6 +289,7 @@ ChzzkVideoDownloader video_no または url --thumb best
 
 - `skip`: 保存しない
 - `match`: 選択した動画画質に合わせて保存（サーバーのデフォルト）
+- `save`: 互換性を保つために残されている`match`の別名
 - `best`: 可能な場合、最高解像度で保存
 
 このオプションをデフォルトに設定したい場合は、以下のように`--thumb`のみを使用してください。

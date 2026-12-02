@@ -7,7 +7,7 @@
 </div>
 
 ## 버전
-Version 2.13.1, November 25, 2026 00:00:00
+Version 2.14.0, December 04, 2026 00:00:00
 
 ## 선행 요건
 - **[필수]** Streamlink (Streamlink 8.6.1 또는 상위 버전 필요)
@@ -81,7 +81,7 @@ video                   다운로드할 비디오 번호 또는 URL
 --category [CATEGORY]   저장 분류 방법을 설정합니다 (none|streamer)
 --exist [EXIST]         대상 파일이 이미 존재할 때 저장 방법을 설정합니다 (rename|skip|overwrite)
 --threshold [THRESHOLD] 디스크 공간 임계값을 설정합니다 (1-50%)
---thumb [THUMB]         미리보기 이미지의 처리 방식을 설정합니다 (skip|match|best)
+--thumb [THUMB]         미리보기 이미지의 처리 방식을 설정합니다 (skip|match|save|best)
 ```
 
 #### 메타데이터
@@ -115,7 +115,7 @@ video                   다운로드할 비디오 번호 또는 URL
 
 ## 사용 예시
 ```powershell
-ChzzkVideoDownloader 1602969 --thumb save --work work --out out --temp temp
+ChzzkVideoDownloader 1602969 --thumb best --work work --out out --temp temp
 ```
 
 ## 다운로드할 비디오 설정
@@ -291,6 +291,7 @@ ChzzkVideoDownloader video_no 또는 url --thumb best
 
 - `skip` - 저장하지 않음
 - `match` - 선택한 영상 화질에 맞춰 저장 (서버 기본값)
+- `save` - 호환성을 위해 유지되는 `match`의 별칭
 - `best` - 가능한 경우 최고 해상도로 저장
 
 이 선택 사항을 기본값으로 되돌리려면 형식 없이 `--thumb`만 사용하세요.
