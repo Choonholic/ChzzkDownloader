@@ -31,7 +31,7 @@ Downloader for Chzzk live streams
 </div>
 
 ### Version
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** Streamlink (Requires Streamlink 8.6.1 or higher)
@@ -159,7 +159,7 @@ Downloader for Chzzk replay videos
 </div>
 
 ### Version
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** Streamlink (Requires Streamlink 8.6.1 or higher)
@@ -203,7 +203,7 @@ video                   Video number or URL to download
 --offset OFFSET         Set amount of time to skip from the beginning of the video (for single-source HLS downloads only)
 --duration DURATION     Set maximum duration to download (for single-source HLS downloads only)
 --download [DOWNLOAD]   Set download method
---limit [LIMIT]         Set max download speed
+--limit [LIMIT]         Set max download speed (ABR_HLS only)
 --cdn [CDN]             Set CDN to use for video downloads (default, naver, akamai)
 ```
 
@@ -286,7 +286,7 @@ Downloader for Chzzk clips
 </div>
 
 ### Version
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** The official major versions of FFmpeg (Requires FFmpeg 8.0 or higher)
@@ -395,7 +395,7 @@ Finalizer for Chzzk transport streams
 </div>
 
 ### Version
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** The official major versions of FFmpeg (Requires FFmpeg 8.0 or higher)

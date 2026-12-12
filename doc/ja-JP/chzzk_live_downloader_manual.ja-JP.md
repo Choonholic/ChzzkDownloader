@@ -7,7 +7,7 @@ Chzzkのストリーム用のダウンローダー
 </div>
 
 ## バージョン
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ## 必須事項
 - **[必須]** Streamlink（Streamlink 8.6.1またはそれ以上が必要）

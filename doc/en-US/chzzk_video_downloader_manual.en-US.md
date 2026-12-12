@@ -7,7 +7,7 @@ Downloader for Chzzk replay videos
 </div>
 
 ## Version
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ## Prerequisites
 - **[Mandatory]** Streamlink (Requires Streamlink 8.6.1 or higher)
@@ -51,7 +51,7 @@ video                   Video number or URL to download
 --offset OFFSET         Set amount of time to skip from the beginning of the video (for single-source HLS downloads only)
 --duration DURATION     Set maximum duration to download (for single-source HLS downloads only)
 --download [DOWNLOAD]   Set download method (default|alter)
---limit [LIMIT]         Set max download speed (e.g. 512K, 10M, 1G, default: 0)
+--limit [LIMIT]         Set max download speed (ABR_HLS only; e.g. 512K, 10M, 1G, default: 0)
 --cdn [CDN]             Set CDN to use for video downloads (default, naver, akamai)
 ```
 
@@ -209,7 +209,7 @@ ChzzkVideoDownloader video_no or url -q 720p
 ChzzkVideoDownloader video_no or url --quality 720p
 ```
 
-If you want to set this option to default, just use `-q` or `--quality` like below.
+To reset this option to its default value, use `-q` or `--quality` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url -q
@@ -237,7 +237,7 @@ By default, the filename of videos and thumbnails to be saved will be `[{live_da
 ChzzkVideoDownloader video_no or url --name "[{name}][{category}] {title}"
 ```
 
-If you want to set this option to default, just use `--name` without format like below.
+To reset this option to its default value, use `--name` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --name
@@ -295,7 +295,7 @@ The following handling methods can be set with options of `--thumb` parameter.
 - `save`: Alias for `match`, retained for compatibility.
 - `best`: Use the highest resolution available.
 
-If you want to set this option to default, just use `--thumb` like below.
+To reset this option to its default value, use `--thumb` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --thumb
@@ -329,7 +329,7 @@ The following display methods can be set with options of `--display` parameter.
 - `fluent` - Show fluent details.
 - `all` - Show all details.
 
-If you want to set this option to default, just use `-d` or `--display` like below.
+To reset this option to its default value, use `-d` or `--display` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url -d
@@ -355,7 +355,7 @@ The following finalization methods can be set with options of `--final` paramete
 ChzzkVideoDownloader video_no or url --final convert
 ```
 
-If you want to set this option to default, just use `--final` like below.
+To reset this option to its default value, use `--final` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --final
@@ -380,7 +380,7 @@ For example, if the file `hevc_sw_128k.set` contains the above settings, you can
 ChzzkVideoDownloader video_no or url --final cconvert --custom=hevc_sw_128k.set
 ```
 
-If you want to set this option to default, just use `--custom` without options like below.
+To reset this option to its default value, use `--custom` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --custom
@@ -439,7 +439,7 @@ You can use the following command to specify the directory where required files 
 ChzzkVideoDownloader video_no or url --work work
 ```
 
-If you want to set this option to default, just use `--work` without directory like below.
+To reset this option to its default value, use `--work` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --work
@@ -458,7 +458,7 @@ By default, all files are categorized and saved in subdirectories by streamer. I
 ChzzkVideoDownloader video_no or url --category none
 ```
 
-If you want to set this option to default, just use `--out` and `--category` without options like below.
+To reset this option to its default value, use `--out` and `--category` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --out --category
@@ -471,7 +471,7 @@ You can use the following command to specify the temporary directory where the f
 ChzzkVideoDownloader video_no or url --temp temp
 ```
 
-If you want to set this option to default, just use `--temp` without like below.
+To reset this option to its default value, use `--temp` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --temp
@@ -520,7 +520,7 @@ ChzzkVideoDownloader video_no or url --exist overwrite
 ChzzkVideoDownloader video_no or url --exist skip
 ```
 
-If you want to set this option to default, just use `--exist` without like below.
+To reset this option to its default value, use `--exist` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --exist
@@ -529,11 +529,13 @@ ChzzkVideoDownloader video_no or url --exist
 ## Setting max download speed to control network bandwidth
 Use the following command when you need to limit the download speed to control network bandwidth. `0` means unrestricted. You can append `K`, `M` or `G`. (`1K`=`1024`, `1M`=`1024K`, `1G`=`1024M`)
 
+This feature applies only to videos in the `ABR_HLS` format. The download speed limit setting does not apply to other video formats.
+
 ```powershell
 ChzzkVideoDownloader video_no or url --limit 10M
 ```
 
-If you want to set this option to default, just use `--limit` without like below.
+To reset this option to its default value, use `--limit` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --limit
@@ -557,7 +559,7 @@ To disable the feature that stops downloads based on free disk space, use the fo
 ChzzkVideoDownloader video_no or url --threshold -
 ```
 
-If you want to set this option to default, just use `--threshold` without like below.
+To reset this option to its default value, use `--threshold` without specifying a value, as shown below.
 
 ```powershell
 ChzzkVideoDownloader video_no or url --threshold

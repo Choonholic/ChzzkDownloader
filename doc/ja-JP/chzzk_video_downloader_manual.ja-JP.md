@@ -7,7 +7,7 @@ Chzzkのリプレイビデオ用のダウンローダー
 </div>
 
 ## バージョン
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ## 必須事項
 - **[必須]** Streamlink（Streamlink 8.6.1またはそれ以上が必要）
@@ -51,7 +51,7 @@ video                   ダウンロードするビデオ番号またはURL
 --offset OFFSET         冒頭からスキップする時間を設定 (単一ソースのHLSダウンロードのみ対応)
 --duration DURATION     ダウンロードする最大持続時間を設定 (単一ソースのHLSダウンロードのみ対応)
 --download [DOWNLOAD]   ダウンロード方法を設定 (default|alter)
---limit [LIMIT]         最大ダウンロード速度を設定 (例: 512K, 10M, 1G, デフォルト: 0)
+--limit [LIMIT]         最大ダウンロード速度を設定 (ABR_HLS のみ, 例: 512K, 10M, 1G, デフォルト: 0)
 --cdn [CDN]             ビデオのダウンロードに使用するCDNを設定 (default, naver, akamai)
 ```
 
@@ -525,6 +525,8 @@ ChzzkVideoDownloader video_no または url --exist
 
 ## 最大ダウンロード速度の設定 (ネットワーク帯域幅の制御)
 ネットワーク帯域幅を制御するためにダウンロード速度を制限する必要がある場合は、以下のコマンドを使用してください。`0`を指定すると制限なしになります。`K`、`M`、`G`を付加できます。(`1K`=`1024`, `1M`=`1024K`, `1G`=`1024M`)
+
+この機能は、動画形式が`ABR_HLS`の場合にのみ適用されます。それ以外の動画形式では、ダウンロード速度制限の設定は適用されません。
 
 ```powershell
 ChzzkVideoDownloader video_no または url --limit 10M

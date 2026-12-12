@@ -7,7 +7,7 @@ Downloader for Chzzk clips
 </div>
 
 ## Version
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ## Prerequisites
 - **[Mandatory]** The official major versions of FFmpeg (Requires FFmpeg 8.0 or higher)
@@ -170,7 +170,7 @@ By default, the filename of clips and thumbnails to be saved will be `[{download
 ChzzkClipDownloader clip_uid or url --name "[{name}][{category}] {title}"
 ```
 
-If you want to set this option to default, just use `--name` without format like below.
+To reset this option to its default value, use `--name` without specifying a value, as shown below.
 
 ```powershell
 ChzzkClipDownloader clip_uid or url --name
@@ -223,7 +223,7 @@ The following handling methods can be set with options of `--thumb` parameter.
 - `save`: Alias for `match`, retained for compatibility.
 - `best`: Use the highest resolution available.
 
-If you want to set this option to default, just use `--thumb` like below.
+To reset this option to its default value, use `--thumb` without specifying a value, as shown below.
 
 ```powershell
 ChzzkClipDownloader clip_uid or url --thumb
@@ -257,7 +257,7 @@ The following display methods can be set with options of `--display` parameter.
 - `fluent` - Show fluent details.
 - `all` - Show all details.
 
-If you want to set this option to default, just use `-d` or `--display` like below.
+To reset this option to its default value, use `-d` or `--display` without specifying a value, as shown below.
 
 ```powershell
 ChzzkClipDownloader clip_uid or url -d
@@ -271,7 +271,7 @@ You can use the following command to specify the directory where required files 
 ChzzkClipDownloader clip_uid or url --work work
 ```
 
-If you want to set this option to default, just use `--work` without directory like below.
+To reset this option to its default value, use `--work` without specifying a value, as shown below.
 
 ```powershell
 ChzzkClipDownloader clip_uid or url --work
@@ -290,7 +290,7 @@ By default, all files are categorized and saved in subdirectories by streamer. I
 ChzzkClipDownloader clip_uid or url --category none
 ```
 
-If you want to set this option to default, just use `--out` and `--category` without options like below.
+To reset this option to its default value, use `--out` and `--category` without specifying a value, as shown below.
 
 ```powershell
 ChzzkClipDownloader clip_uid or url --out --category
@@ -303,7 +303,7 @@ You can use the following command to specify the temporary directory where the f
 ChzzkClipDownloader clip_uid or url --temp temp
 ```
 
-If you want to set this option to default, just use `--temp` without like below.
+To reset this option to its default value, use `--temp` without specifying a value, as shown below.
 
 ```powershell
 ChzzkClipDownloader clip_uid or url --temp
@@ -352,7 +352,7 @@ ChzzkClipDownloader clip_uid or url --exist overwrite
 ChzzkClipDownloader clip_uid or url --exist skip
 ```
 
-If you want to set this option to default, just use `--exist` without like below.
+To reset this option to its default value, use `--exist` without specifying a value, as shown below.
 
 ```powershell
 ChzzkClipDownloader clip_uid or url --exist
@@ -365,7 +365,7 @@ Use the following command when you need to limit the download speed to control n
 ChzzkClipDownloader clip_uid or url --limit 10M
 ```
 
-If you want to set this option to default, just use `--limit` without like below.
+To reset this option to its default value, use `--limit` without specifying a value, as shown below.
 
 ```powershell
 ChzzkClipDownloader clip_uid or url --limit
@@ -389,7 +389,7 @@ To disable the feature that stops downloads based on free disk space, use the fo
 ChzzkClipDownloader clip_uid or url --threshold -
 ```
 
-If you want to set this option to default, just use `--threshold` without like below.
+To reset this option to its default value, use `--threshold` without specifying a value, as shown below.
 
 ```powershell
 ChzzkClipDownloader clip_uid or url --threshold

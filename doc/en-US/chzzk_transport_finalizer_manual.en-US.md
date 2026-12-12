@@ -7,7 +7,7 @@ Finalizer for Chzzk transport streams
 </div>
 
 ## Version
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ## Prerequisites
 - **[Mandatory]** The official major versions of FFmpeg (Requires FFmpeg 8.0 or higher)
@@ -89,7 +89,7 @@ You can use the following command to specify the directory where required files 
 ChzzkTransportFinalizer --work work
 ```
 
-If you want to set this option to default, just use `--work` without directory like below.
+To reset this option to its default value, use `--work` without specifying a value, as shown below.
 
 ```powershell
 ChzzkTransportFinalizer --work
@@ -102,7 +102,7 @@ Chzzk Transport Finalizer watches the directory where stream files are saved and
 ChzzkTransportFinalizer --watch out
 ```
 
-If you want to set this option to default, just use `--watch` without directory like below.
+To reset this option to its default value, use `--watch` without specifying a value, as shown below.
 
 ```powershell
 ChzzkTransportFinalizer --watch
@@ -115,7 +115,7 @@ By default, Chzzk Transport Finalizer watches the directory including all of its
 ChzzkTransportFinalizer --watch out --watch-trav direct
 ```
 
-If you want to set this option to default, just use `--watch-trav` without directory like below.
+To reset this option to its default value, use `--watch-trav` without specifying a value, as shown below.
 
 ```powershell
 ChzzkTransportFinalizer --watch out --watch-trav
@@ -128,7 +128,7 @@ Depending on the options, Chzzk Transport Finalizer watches either entire direct
 ChzzkTransportFinalizer --watch out --exclude out\exc
 ```
 
-If you want to set this option to default, just use `--exclude` without directory like below.
+To reset this option to its default value, use `--exclude` without specifying a value, as shown below.
 
 ```powershell
 ChzzkTransportFinalizer --watch out --exclude
@@ -141,7 +141,7 @@ By default, Chzzk Transport Finalizer watches the specified directory only. Use 
 ChzzkTransportFinalizer --watch out --excluded out\exc --exclude-trav recursive
 ```
 
-If you want to set this option to default, just use `--exclude-trav` without directory like below.
+To reset this option to its default value, use `--exclude-trav` without specifying a value, as shown below.
 
 ```powershell
 ChzzkTransportFinalizer --watch out --excluded out\exc --exclude-trav
@@ -200,7 +200,7 @@ For example, if the file `hevc_sw_128k.set` contains the above settings, you can
 ChzzkTransportFinalizer --convert=hevc_sw_128k.set
 ```
 
-If you want to set this option to default, just use `--convert` without options like below.
+To reset this option to its default value, use `--convert` without specifying a value, as shown below.
 
 ```powershell
 ChzzkTransportFinalizer --convert
@@ -227,7 +227,7 @@ The following display methods can be set with options of `--display` parameter.
 - `fluent` - Show fluent details.
 - `all` - Show all details.
 
-If you want to set this option to default, just use `-d` or `--display` like below.
+To reset this option to its default value, use `-d` or `--display` without specifying a value, as shown below.
 
 ```powershell
 ChzzkTransportFinalizer -d
@@ -242,7 +242,7 @@ ChzzkTransportFinalizer --exist overwrite
 ChzzkTransportFinalizer --exist skip
 ```
 
-If you want to set this option to default, just use `--exist` without like below.
+To reset this option to its default value, use `--exist` without specifying a value, as shown below.
 
 ```powershell
 ChzzkTransportFinalizer --exist
@@ -266,7 +266,7 @@ To disable the feature that stops finalization based on free disk space, use the
 ChzzkTransportFinalizer --threshold -
 ```
 
-If you want to set this option to default, just use `--threshold` without like below.
+To reset this option to its default value, use `--threshold` without specifying a value, as shown below.
 
 ```powershell
 ChzzkTransportFinalizer --threshold

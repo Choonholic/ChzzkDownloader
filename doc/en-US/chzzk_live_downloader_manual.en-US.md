@@ -7,7 +7,7 @@ Downloader for Chzzk live streams
 </div>
 
 ## Version
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ## Prerequisites
 - **[Mandatory]** Streamlink (Requires Streamlink 8.6.1 or higher)
@@ -222,7 +222,7 @@ ChzzkLiveDownloader -q 720p
 ChzzkLiveDownloader --quality 720p
 ```
 
-If you want to set this option to default, just use `-q` or `--quality` like below.
+To reset this option to its default value, use `-q` or `--quality` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader -q
@@ -250,7 +250,7 @@ By default, the filename of videos and thumbnails to be saved will be `[{downloa
 ChzzkLiveDownloader --name "[{name}][{category}] {title}"
 ```
 
-If you want to set this option to default, just use `--name` without format like below.
+To reset this option to its default value, use `--name` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --name
@@ -308,7 +308,7 @@ By default, the detection interval for live streams is set to 60 seconds. To cha
 ChzzkLiveDownloader --detect n
 ```
 
-If you want to set this option to default, just use `--detect` like below.
+To reset this option to its default value, use `--detect` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --detect
@@ -343,7 +343,7 @@ The following handling methods can be set with options of `--thumb` parameter.
 - `save`: Alias for `match`, retained for compatibility.
 - `best`: Use the highest resolution available.
 
-If you want to set this option to default, just use `--thumb` like below.
+To reset this option to its default value, use `--thumb` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --thumb
@@ -377,7 +377,7 @@ The following display methods can be set with options of `--display` parameter.
 - `fluent` - Show fluent details.
 - `all` - Show all details.
 
-If you want to set this option to default, just use `-d` or `--display` like below.
+To reset this option to its default value, use `-d` or `--display` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader -d
@@ -403,7 +403,7 @@ The following finalization methods can be set with options of `--final` paramete
 ChzzkLiveDownloader --final convert
 ```
 
-If you want to set this option to default, just use `--final` like below.
+To reset this option to its default value, use `--final` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --final
@@ -428,7 +428,7 @@ For example, if the file `hevc_sw_128k.set` contains the above settings, you can
 ChzzkLiveDownloader --final cconvert --custom=hevc_sw_128k.set
 ```
 
-If you want to set this option to default, just use `--custom` without options like below.
+To reset this option to its default value, use `--custom` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --custom
@@ -483,7 +483,7 @@ The following stream methods can be set with options of `--stream` parameter.
 - `request-timemachine` - Retrieves the stream information from the Chzzk Time Machine API if possible.
 - `force-timemachine` - Retrieves forcibly the stream information from the Chzzk Time Machine API even if the Time Machine is not enabled.
 
-If you want to set this option to default, just use `--stream` like below.
+To reset this option to its default value, use `--stream` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --stream
@@ -496,7 +496,7 @@ You can use the following command to specify the directory where required files 
 ChzzkLiveDownloader --work work
 ```
 
-If you want to set this option to default, just use `--work` without directory like below.
+To reset this option to its default value, use `--work` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --work
@@ -515,7 +515,7 @@ By default, all files are categorized and saved in subdirectories by streamer. I
 ChzzkLiveDownloader --category none
 ```
 
-If you want to set this option to default, just use `--out` and `--category` without options like below.
+To reset this option to its default value, use `--out` and `--category` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --out --category
@@ -528,7 +528,7 @@ You can use the following command to specify the temporary directory where the f
 ChzzkLiveDownloader --temp temp
 ```
 
-If you want to set this option to default, just use `--temp` without directory like below.
+To reset this option to its default value, use `--temp` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --temp
@@ -577,7 +577,7 @@ ChzzkLiveDownloader --exist overwrite
 ChzzkLiveDownloader --exist skip
 ```
 
-If you want to set this option to default, just use `--exist` like below.
+To reset this option to its default value, use `--exist` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --exist
@@ -601,7 +601,7 @@ To disable the feature that stops downloads based on free disk space, use the fo
 ChzzkLiveDownloader --threshold -
 ```
 
-If you want to set this option to default, just use `--threshold` like below.
+To reset this option to its default value, use `--threshold` without specifying a value, as shown below.
 
 ```powershell
 ChzzkLiveDownloader --threshold

@@ -7,7 +7,7 @@
 </div>
 
 ## 버전
-Version 2.14.0, December 04, 2026 00:00:00
+Version 2.15.0, December 13, 2026 00:00:00
 
 ## 선행 요건
 - **[필수]** Streamlink (Streamlink 8.6.1 또는 상위 버전 필요)
@@ -51,7 +51,7 @@ video                   다운로드할 비디오 번호 또는 URL
 --offset OFFSET         다운로드 시작 지점을 설정합니다 (단일 소스 HLS 다운로드 전용)
 --duration DURATION     다운로드 길이를 설정합니다 (단일 소스 HLS 다운로드 전용)
 --download [DOWNLOAD]   다운로드 방법을 설정합니다 (default|alter)
---limit [LIMIT]         최대 다운로드 속도를 설정합니다 (예: 512K, 10M, 1G, 기본값: 0)
+--limit [LIMIT]         최대 다운로드 속도를 설정합니다 (ABR_HLS 전용, 예: 512K, 10M, 1G, 기본값: 0)
 --cdn [CDN]             비디오 다운로드에 사용할 CDN을 설정합니다. (default, naver, akamai)
 ```
 
@@ -527,6 +527,8 @@ ChzzkVideoDownloader video_no 또는 url --exist
 
 ## 최대 다운로드 속도 설정 (네트워크 대역폭 제어)
 네트워크 대역폭을 제어하기 위해 다운로드 속도를 제한할 필요가 있을 때는 다음 명령어를 사용하세요. `0`을 지정하면 제한하지 않음을 뜻합니다. `K`, `M`, `G` 단위를 사용할 수도 있습니다. (`1K`=`1024`, `1M`=`1024K`, `1G`=`1024M`)
+
+이 기능은 영상 형식이 `ABR_HLS`인 경우에만 적용됩니다. 그 외의 영상 형식에서는 다운로드 속도 제한 설정이 적용되지 않습니다.
 
 ```powershell
 ChzzkVideoDownloader video_no 또는 url --limit 10M
