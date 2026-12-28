@@ -7,7 +7,7 @@ Downloader for Chzzk live streams
 </div>
 
 ## Version
-Version 2.15.0, December 13, 2026 00:00:00
+Version 2.16.0, December 31, 2026 00:00:00
 
 ## Prerequisites
 - **[Mandatory]** Streamlink (Requires Streamlink 8.6.1 or higher)
@@ -50,7 +50,7 @@ Use `-h detailed` to show detailed help for all options.
 -q, --quality [QUALITY] Set target quality to download (e.g. 1080p)
 --codec [CODEC]         Set preferred video codec (auto or h264)
 --once URL              Download a live stream only once
---stream [STREAM]       Set stream retrieving method (standard|request-timemachine|force-timemachine)
+--stream [STREAM]       Set stream retrieval method (standard|request-timemachine|force-timemachine)
 --offset OFFSET         Set amount of time to skip from the beginning of the stream
 --duration DURATION     Set maximum stream duration to download
 --detect [DETECT]       Set detection interval (default: 60, 10-300)
@@ -470,18 +470,20 @@ ChzzkLiveDownloader --duration 1:23:45.67
 ChzzkLiveDownloader --duration 1h30m45.67s
 ```
 
-## Setting Stream Retrieving Method
-By default, ChzzkLiveDownloader retrieves stream information from the Chzzk Time Machine API to download the stream at the earliest possible time. However, you can set stream retrieving method based of your preferences with the following command.
+## Setting the Stream Retrieval Method
+By default, ChzzkLiveDownloader attempts to use Time Machine recording, if enabled for the broadcast, to download the stream from the earliest available point. However, you can specify your preferred stream retrieval method using the following command.
 
 ```powershell
 ChzzkLiveDownloader --stream standard
 ```
 
-The following stream methods can be set with options of `--stream` parameter.
+The following stream retrieval methods can be specified using the `--stream` parameter.
 
-- `standard` - Retrieves the stream information from the Chzzk default API.
-- `request-timemachine` - Retrieves the stream information from the Chzzk Time Machine API if possible.
-- `force-timemachine` - Retrieves forcibly the stream information from the Chzzk Time Machine API even if the Time Machine is not enabled.
+- `standard` - Use standard live recording.
+- `request-timemachine` - Attempt Time Machine recording if enabled for the broadcast (default).
+- `force-timemachine` - Attempt Time Machine recording regardless of whether it is enabled for the broadcast.
+
+If Time Machine recording is unavailable, ChzzkLiveDownloader automatically falls back to standard live recording.
 
 To reset this option to its default value, use `--stream` without specifying a value, as shown below.
 

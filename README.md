@@ -31,7 +31,7 @@ Downloader for Chzzk live streams
 </div>
 
 ### Version
-Version 2.15.0, December 13, 2026 00:00:00
+Version 2.16.0, December 31, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** Streamlink (Requires Streamlink 8.6.1 or higher)
@@ -74,7 +74,7 @@ Use `-h detailed` to show detailed help for all options.
 -q, --quality [QUALITY] Set target quality to download
 --codec [CODEC]         Set preferred video codec (auto or h264)
 --once URL              Download a live stream only once
---stream [STREAM]       Set stream retrieving method
+--stream [STREAM]       Set stream retrieval method
 --offset OFFSET         Set amount of time to skip from the beginning of the stream
 --duration DURATION     Set maximum stream duration to download
 --detect [DETECT]       Set detection interval
@@ -159,7 +159,7 @@ Downloader for Chzzk replay videos
 </div>
 
 ### Version
-Version 2.15.0, December 13, 2026 00:00:00
+Version 2.16.0, December 31, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** Streamlink (Requires Streamlink 8.6.1 or higher)
@@ -286,7 +286,7 @@ Downloader for Chzzk clips
 </div>
 
 ### Version
-Version 2.15.0, December 13, 2026 00:00:00
+Version 2.16.0, December 31, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** The official major versions of FFmpeg (Requires FFmpeg 8.0 or higher)
@@ -395,7 +395,7 @@ Finalizer for Chzzk transport streams
 </div>
 
 ### Version
-Version 2.15.0, December 13, 2026 00:00:00
+Version 2.16.0, December 31, 2026 00:00:00
 
 ### Prerequisites For Executables
 - **[Mandatory]** The official major versions of FFmpeg (Requires FFmpeg 8.0 or higher)

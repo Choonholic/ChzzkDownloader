@@ -7,7 +7,7 @@
 </div>
 
 ## 버전
-Version 2.15.0, December 13, 2026 00:00:00
+Version 2.16.0, December 31, 2026 00:00:00
 
 ## 선행 요건
 - **[필수]** Streamlink (Streamlink 8.6.1 또는 상위 버전 필요)

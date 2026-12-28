@@ -20,7 +20,7 @@ Python開発者（いわゆるPythonista）の方は、普段使用しているP
 
 Pythonがインストールされていない場合は、Pythonランタイムが同梱されたWindows用インストーラーを使用できます。
 
-1. [streamlink-8.6.3-1-py315-x86_64.exe](https://github.com/streamlink/windows-builds/releases/download/8.6.3-1/streamlink-8.6.3-1-py315-x86_64.exe)をダウンロードします。
+1. [streamlink-8.7.0-1-py315-x86_64.exe](https://github.com/streamlink/windows-builds/releases/download/8.7.0-1/streamlink-8.7.0-1-py315-x86_64.exe)をダウンロードします。
 2. ダウンロードしたインストーラーを実行します。
 3. インストール対象のユーザーを選択する画面では、**Install for anyone using this computer**を選択します。
 4. インストール完了後、システム環境設定の変更を確実に反映させるため、コンピューターを再起動します。

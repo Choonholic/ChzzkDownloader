@@ -20,7 +20,7 @@ Python 개발자, 이른바 파이써니스타(Pythonista)라면 평소 사용�
 
 Python이 설치되어 있지 않다면 Python 런타임이 포함된 Windows용 설치 파일을 사용할 수 있습니다.
 
-1. [streamlink-8.6.3-1-py315-x86_64.exe](https://github.com/streamlink/windows-builds/releases/download/8.6.3-1/streamlink-8.6.3-1-py315-x86_64.exe)를 다운로드합니다.
+1. [streamlink-8.7.0-1-py315-x86_64.exe](https://github.com/streamlink/windows-builds/releases/download/8.7.0-1/streamlink-8.7.0-1-py315-x86_64.exe)를 다운로드합니다.
 2. 다운로드한 설치 파일을 실행합니다.
 3. 설치 대상을 선택하는 화면에서 **Install for anyone using this computer**를 선택합니다.
 4. 설치가 완료되면 시스템 환경 설정 변경 사항을 확실히 적용하기 위해 컴퓨터를 다시 시작합니다.
